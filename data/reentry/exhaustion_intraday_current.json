@@ -1,9 +1,9 @@
 {
   "research_only": true,
   "official_completed_close_signal_modified": false,
-  "generated_at_utc": "2026-12-03T15:22:25.718210+00:00",
-  "state": "WASHOUT",
-  "candidate_action": "GO_EARLY_INTRADAY",
+  "generated_at_utc": "2026-12-03T15:45:58.286818+00:00",
+  "state": "WASHOUT_WATCH",
+  "candidate_action": "WATCH_EARLY_TURN",
   "semantics": {
     "OVERSOLD": "selling remains stretched with no intraday turn",
     "WASHOUT_WATCH": "one independent family has turned",
@@ -11,38 +11,36 @@
     "CONFIRMED": "reserved for later completed-session corroboration; never assigned by this intraday script"
   },
   "daily_context_state": "WASHOUT",
-  "turn_family_count": 2,
+  "turn_family_count": 1,
   "families": {
     "fast_breadth_turn": false,
-    "momentum_turn": true,
+    "momentum_turn": false,
     "net_volume_turn": true,
     "down_up_ratio_relief": false
   },
   "values": {
     "market_date": "2026-12-03",
-    "timestamp_et": "2026-12-03T10:22:24.667215-05:00",
-    "state": "WASHOUT",
-    "candidate_action": "GO_EARLY_INTRADAY",
-    "turn_family_count": 2,
+    "timestamp_et": "2026-12-03T10:45:56.885808-05:00",
+    "state": "WASHOUT_WATCH",
+    "candidate_action": "WATCH_EARLY_TURN",
+    "turn_family_count": 1,
     "daily_context_state": "WASHOUT",
-    "SPXA20R": 56.0,
+    "SPXA20R": 55.2,
     "NYMO": 38.48,
     "NAMO": 45.84,
-    "NYUD": -126.318825,
-    "NAUD": 1352.133382,
-    "nyse_down_up_ratio": 1.4950321715316852,
-    "nasdaq_down_up_ratio": 0.4167842495369491,
-    "NAADV": 1612.0,
-    "NADEC": 2494.0,
-    "NASI_RSI": 36.95659802186198,
-    "NASI_EMA4": 45.66099133160695,
-    "NASI_EMA10": 50.467991644102966,
+    "NYUD": -126.96212400000007,
+    "NAUD": 1813.060515,
+    "nyse_down_up_ratio": 1.3180632747739942,
+    "nasdaq_down_up_ratio": 0.3852671296506958,
+    "NAADV": 1993.0,
+    "NADEC": 2291.0,
+    "NASI_RSI": 37.831846818628016,
+    "NASI_EMA4": 46.011090850313366,
+    "NASI_EMA10": 50.627127788969524,
     "NASI_DIRECTION": "FALLING",
-    "VVIX": 91.3,
+    "VVIX": 91.27,
     "VVIX_PRIOR_CLOSE": 86.95,
     "VVIX_DIRECTION": "RISING",
-    "MMFD": 51.12803984764137,
-    "MMFD_STATE": "NORMAL",
     "SKEW_OFFICIAL_CLOSE": 152.8,
     "SKEW_OFFICIAL_PERCENTILE_2Y": 78.57142857142857
   },
@@ -52,14 +50,14 @@
     "bootstrap_start_date": "2026-01-02",
     "bootstrap_end_date": "2026-11-18",
     "completed_daily_observations": 221,
-    "live_advances": 1612.0,
-    "live_declines": 2494.0,
-    "ratio_adjusted_net_advances": -214.80759863614222,
-    "mcclellan_oscillator": -40.97096866767032,
-    "summation_index": -2970.5543465107708,
-    "nasi_rsi": 36.95659802186198,
-    "nasi_ema4": 45.66099133160695,
-    "nasi_ema10": 50.467991644102966,
+    "live_advances": 1993.0,
+    "live_declines": 2291.0,
+    "ratio_adjusted_net_advances": -69.56115779645191,
+    "mcclellan_oscillator": -33.7086466256858,
+    "summation_index": -2963.2920244687866,
+    "nasi_rsi": 37.831846818628016,
+    "nasi_ema4": 46.011090850313366,
+    "nasi_ema10": 50.627127788969524,
     "prior_completed_rsi": 42.50421851842512,
     "direction_vs_prior_close": "FALLING",
     "oversold_below_30": false,
@@ -69,7 +67,7 @@
   },
   "stockcharts_quote_provenance": {
     "$SPXA20R": {
-      "vendor_timestamp": "2026-12-03 10:22:00",
+      "vendor_timestamp": "2026-12-03 10:45:30",
       "realtime": true,
       "cached": true,
       "available": true
@@ -87,55 +85,55 @@
       "available": true
     },
     "$NYUD": {
-      "vendor_timestamp": "2026-12-03 10:05:00",
+      "vendor_timestamp": "2026-12-03 10:29:00",
       "realtime": true,
       "cached": true,
       "available": true
     },
     "$NAUD": {
-      "vendor_timestamp": "2026-12-03 10:05:00",
+      "vendor_timestamp": "2026-12-03 10:29:00",
       "realtime": true,
       "cached": true,
       "available": true
     },
     "$NYUPV": {
-      "vendor_timestamp": "2026-12-03 10:05:00",
+      "vendor_timestamp": "2026-12-03 10:29:00",
       "realtime": true,
       "cached": true,
       "available": true
     },
     "$NYDNV": {
-      "vendor_timestamp": "2026-12-03 10:05:00",
+      "vendor_timestamp": "2026-12-03 10:29:00",
       "realtime": true,
       "cached": true,
       "available": true
     },
     "$NAUPV": {
-      "vendor_timestamp": "2026-12-03 10:05:00",
+      "vendor_timestamp": "2026-12-03 10:29:00",
       "realtime": true,
       "cached": true,
       "available": true
     },
     "$NADNV": {
-      "vendor_timestamp": "2026-12-03 10:05:00",
+      "vendor_timestamp": "2026-12-03 10:29:00",
       "realtime": true,
       "cached": true,
       "available": true
     },
     "$NAADV": {
-      "vendor_timestamp": "2026-12-03 10:05:00",
+      "vendor_timestamp": "2026-12-03 10:29:00",
       "realtime": true,
       "cached": true,
       "available": true
     },
     "$NADEC": {
-      "vendor_timestamp": "2026-12-03 10:05:00",
+      "vendor_timestamp": "2026-12-03 10:29:00",
       "realtime": true,
       "cached": true,
       "available": true
     },
     "$VVIX": {
-      "vendor_timestamp": "2026-12-03 10:22:16",
+      "vendor_timestamp": "2026-12-03 10:45:46",
       "realtime": true,
       "cached": true,
       "available": true
@@ -143,42 +141,10 @@
   },
   "source_note": "Intraday breadth and VVIX from StockCharts delayed quote feed; per-symbol vendor timestamp/realtime/cached metadata is preserved in stockcharts_quote_provenance. NASI+ is calculated internally from raw Nasdaq breadth with verified Nasdaq Trader current-year daily history. Shadow research only; state can change before the close.",
   "errors": {},
-  "mmfd_live": {
-    "formula_version": "MMFD_EQUIVALENT_ABOVE_LIVE_5DMA_v1",
-    "provisional_intraday": true,
-    "universe_source": "Nasdaq Trader nasdaqlisted + otherlisted",
-    "universe_definition": "US listed non-ETF, non-test equities; obvious warrants/units/rights/preferreds excluded",
-    "universe_size": 6040,
-    "current_day_bars": 3413,
-    "valid_5d_observations": 3413,
-    "above_5dma_count": 1745,
-    "coverage_pct": 56.50662251655629,
-    "mmfd_live": 51.12803984764137,
-    "reference_scale": {
-      "extreme_oversold_below": 15.0,
-      "oversold_below": 30.0,
-      "neutral_center": 50.0,
-      "strong_above": 70.0,
-      "extreme_overbought_above": 85.0
-    },
-    "failed_symbol_slots": 0,
-    "batch_size": 180,
-    "batch_workers": 8,
-    "source_mode": "FULL_UNIVERSE_FALLBACK",
-    "vendor_crosscheck": {
-      "error": "KeyError: 0"
-    },
-    "state": "NORMAL",
-    "timestamp_et": "2026-12-03T10:22:26.180730-05:00"
-  },
-  "vvix_live": {
-    "error": "ValueError: No current VVIX intraday quote",
-    "timestamp_et": "2026-12-03T10:22:26.180730-05:00"
-  },
   "nyse_context": {
     "version": "REENTRY_NYSE_CONTEXT_v1",
     "market_date": "2026-12-03",
-    "timestamp_et": "2026-12-03T10:22:24.667215-05:00",
+    "timestamp_et": "2026-12-03T10:45:56.885808-05:00",
     "decision_input": false,
     "changes_deploy_trigger": false,
     "changes_recovery_stage": false,
@@ -201,10 +167,10 @@
       "nyse_new_highs_lows": {
         "name": "NYSE new highs vs new lows",
         "reference": "$NYHGH / $NYLOW",
-        "new_highs": 14.0,
-        "new_lows": 62.0,
-        "net_new_highs": -48.0,
-        "new_low_share": 0.8157894736842105,
+        "new_highs": 18.0,
+        "new_lows": 63.0,
+        "net_new_highs": -45.0,
+        "new_low_share": 0.7777777777777778,
         "state": "MORE NEW LOWS",
         "direction": "NEGATIVE",
         "meaning": "Compares NYSE stocks making new 52-week highs with those making new 52-week lows. More new lows shows deterioration spreading; more new highs shows leadership broadening.",
@@ -214,7 +180,7 @@
         "changes_recovery_stage": false,
         "freshness_type": "INTRADAY",
         "freshness_state": "LIVE",
-        "last_updated": "2026-12-03 10:06:00",
+        "last_updated": "2026-12-03 10:29:00",
         "status": "READY",
         "source": "StockCharts NYSE New 52-Week Highs/Lows ($NYHGH / $NYLOW)"
       },
@@ -241,7 +207,7 @@
         "name": "Classic NYSE breadth thrust",
         "state": "NEUTRAL",
         "triggered": false,
-        "current_10d_ema": 0.42461661861261235,
+        "current_10d_ema": 0.4319741016357924,
         "recent_10_session_low_ema": 0.33886150124061354,
         "session_count": 16,
         "minimum_sessions": 10,
@@ -255,99 +221,13 @@
         "freshness_type": "CAPTURED_DAILY_HISTORY_PLUS_CURRENT_INTRADAY",
         "status": "READY",
         "source": "StockCharts NYSE advancing and declining issues ($NYADV / $NYDEC)",
-        "current_raw_advance_share": 0.33759194734804493,
-        "last_updated": "2026-12-03 10:06:00",
+        "current_raw_advance_share": 0.3780581039755352,
+        "last_updated": "2026-12-03 10:29:00",
         "freshness_state": "DELAYED"
       }
     },
     "errors": {
       "tick": "KeyError: 0"
-    }
-  },
-  "historical_context": {
-    "version": "REENTRY_HISTORICAL_CONTEXT_v1",
-    "decision_input": false,
-    "minimum_reliable_sessions": 20,
-    "note": "Percentiles are display context only and do not alter REENTRY_UNIFIED_v1. A percentile is withheld until the captured sample reaches the reliability gate.",
-    "metrics": {
-      "NYMO": {
-        "current_value": 38.48,
-        "percentile": null,
-        "sample_percentile": 100.0,
-        "state": "HISTORY BUILDING",
-        "status": "BUILDING_HISTORY",
-        "reliable": false,
-        "session_count": 2,
-        "minimum_reliable_sessions": 20,
-        "history_start_date": "2026-09-09",
-        "history_end_date": "2026-09-10",
-        "methodology": "one completed-session observation per market day"
-      },
-      "NAMO": {
-        "current_value": 45.84,
-        "percentile": null,
-        "sample_percentile": 100.0,
-        "state": "HISTORY BUILDING",
-        "status": "BUILDING_HISTORY",
-        "reliable": false,
-        "session_count": 2,
-        "minimum_reliable_sessions": 20,
-        "history_start_date": "2026-09-09",
-        "history_end_date": "2026-09-10",
-        "methodology": "one completed-session observation per market day"
-      },
-      "NYUD": {
-        "current_value": -126.318825,
-        "percentile": null,
-        "sample_percentile": 40.90909090909091,
-        "state": "HISTORY BUILDING",
-        "status": "BUILDING_HISTORY",
-        "reliable": false,
-        "session_count": 11,
-        "minimum_reliable_sessions": 20,
-        "history_start_date": "2026-09-11",
-        "history_end_date": "2026-12-03",
-        "methodology": "one nearest intraday observation per market day within \u00b145 minutes"
-      },
-      "NAUD": {
-        "current_value": 1352.133382,
-        "percentile": null,
-        "sample_percentile": 86.36363636363636,
-        "state": "HISTORY BUILDING",
-        "status": "BUILDING_HISTORY",
-        "reliable": false,
-        "session_count": 11,
-        "minimum_reliable_sessions": 20,
-        "history_start_date": "2026-09-11",
-        "history_end_date": "2026-12-03",
-        "methodology": "one nearest intraday observation per market day within \u00b145 minutes"
-      },
-      "nyse_down_up_ratio": {
-        "current_value": 1.4950321715316852,
-        "percentile": null,
-        "sample_percentile": 59.09090909090909,
-        "state": "HISTORY BUILDING",
-        "status": "BUILDING_HISTORY",
-        "reliable": false,
-        "session_count": 11,
-        "minimum_reliable_sessions": 20,
-        "history_start_date": "2026-09-11",
-        "history_end_date": "2026-12-03",
-        "methodology": "one nearest intraday observation per market day within \u00b145 minutes"
-      },
-      "nasdaq_down_up_ratio": {
-        "current_value": 0.4167842495369491,
-        "percentile": null,
-        "sample_percentile": 40.90909090909091,
-        "state": "HISTORY BUILDING",
-        "status": "BUILDING_HISTORY",
-        "reliable": false,
-        "session_count": 11,
-        "minimum_reliable_sessions": 20,
-        "history_start_date": "2026-09-11",
-        "history_end_date": "2026-12-03",
-        "methodology": "one nearest intraday observation per market day within \u00b145 minutes"
-      }
     }
   },
   "unified_engine": {
@@ -374,17 +254,17 @@
     "recovery_stage_reason": "The recovery is developing: at least one breadth or momentum confirmation is active now, but confirmation is not yet broad enough to call the recovery fully established.",
     "confirmation_strength": "BUILDING",
     "confirmation_components": {
-      "current_fast_family_count": 2,
-      "context_support_count": 0,
+      "current_fast_family_count": 1,
+      "context_support_count": 2,
       "breadth_confirmation_count": 1,
       "breadth_confirmation": {
         "FAST_BREADTH_CURRENT": false,
-        "MOMENTUM_CURRENT": true,
+        "MOMENTUM_CURRENT": false,
         "MMFD_IMPROVING": false,
-        "NASI_TURNING_UP": false
+        "NASI_TURNING_UP": true
       },
       "volume_confirmation": true,
-      "stress_relief_count": 0
+      "stress_relief_count": 1
     },
     "recovery_stage_is_decision_input": false,
     "oversold_gate": true,
@@ -397,29 +277,29 @@
     },
     "fast_families_current_snapshot": {
       "FAST_BREADTH_TURN": false,
-      "MOMENTUM_TURN": true,
+      "MOMENTUM_TURN": false,
       "NET_VOLUME_TURN": true,
       "DOWN_UP_RATIO_RELIEF": false
     },
     "fast_family_memory_minutes": 30,
     "fast_family_last_seen_et": {
       "FAST_BREADTH_TURN": null,
-      "MOMENTUM_TURN": "2026-12-03T10:22:24.667215-05:00",
-      "NET_VOLUME_TURN": "2026-12-03T10:22:24.667215-05:00",
+      "MOMENTUM_TURN": "2026-12-03T10:23:09.529596-05:00",
+      "NET_VOLUME_TURN": "2026-12-03T10:23:09.529596-05:00",
       "DOWN_UP_RATIO_RELIEF": null
     },
-    "context_support_count": 0,
+    "context_support_count": 2,
     "context_support": {
       "MMFD_IMPROVING": false,
-      "NASI_TURNING_UP": false,
-      "VVIX_EASING": false,
+      "NASI_TURNING_UP": true,
+      "VVIX_EASING": true,
       "SKEW_NARROWING": false
     },
-    "go_latched_for_session": false,
+    "go_latched_for_session": true,
     "go_triggered_at_et": "2026-12-03T10:23:09.529596-05:00",
     "state": "GO_EARLY",
     "decision": "GO_EARLY",
-    "decision_reason": "Oversold setup is active and at least two independent fast reversal families have turned within the recent confirmation window.",
+    "decision_reason": "GO EARLY already fired earlier this market session and remains latched through the close. Current evidence continues to update but cannot revoke the same-day decision.",
     "logic": "Cash action is HOLD CASH when no oversold setup is active, WATCH when the canonical oversold gate is active but no GO has fired, and DEPLOY once GO EARLY qualifies. GO EARLY requires either 2+ fast reversal families within the last 30 minutes, or 1 recent fast family plus 1 current context turn. Once GO EARLY fires, DEPLOY remains latched through that market session and resets on the next market date. Market-condition labels and recovery-stage labels are descriptive context only and do not modify the trigger.",
     "reentry_window_active": true,
     "reentry_window_trigger_date": "2026-12-03",
@@ -430,10 +310,8 @@
     "reentry_window_reason": "A qualifying DEPLOY fired today, opening a favorable re-entry opportunity. The canonical signal remains the decision source; this window is persistent context only.",
     "reentry_window_is_decision_input": false,
     "market_phase": "LIVE_PROVISIONAL",
-    "timestamp_et": "2026-12-03T10:23:09.529596-05:00",
+    "timestamp_et": "2026-12-03T10:46:20.206737-05:00",
     "market_date": "2026-12-03",
-    "data_quality_status": "DEGRADED",
-    "actionable": false,
     "secondary_confirmation": {
       "version": "REENTRY_SECONDARY_CONFIRMATION_v1",
       "decision_input": false,
@@ -597,7 +475,7 @@
     "nyse_context": {
       "version": "REENTRY_NYSE_CONTEXT_v1",
       "market_date": "2026-12-03",
-      "timestamp_et": "2026-12-03T10:22:24.667215-05:00",
+      "timestamp_et": "2026-12-03T10:45:56.885808-05:00",
       "decision_input": false,
       "changes_deploy_trigger": false,
       "changes_recovery_stage": false,
@@ -620,10 +498,10 @@
         "nyse_new_highs_lows": {
           "name": "NYSE new highs vs new lows",
           "reference": "$NYHGH / $NYLOW",
-          "new_highs": 14.0,
-          "new_lows": 62.0,
-          "net_new_highs": -48.0,
-          "new_low_share": 0.8157894736842105,
+          "new_highs": 18.0,
+          "new_lows": 63.0,
+          "net_new_highs": -45.0,
+          "new_low_share": 0.7777777777777778,
           "state": "MORE NEW LOWS",
           "direction": "NEGATIVE",
           "meaning": "Compares NYSE stocks making new 52-week highs with those making new 52-week lows. More new lows shows deterioration spreading; more new highs shows leadership broadening.",
@@ -633,7 +511,7 @@
           "changes_recovery_stage": false,
           "freshness_type": "INTRADAY",
           "freshness_state": "LIVE",
-          "last_updated": "2026-12-03 10:06:00",
+          "last_updated": "2026-12-03 10:29:00",
           "status": "READY",
           "source": "StockCharts NYSE New 52-Week Highs/Lows ($NYHGH / $NYLOW)"
         },
@@ -660,7 +538,7 @@
           "name": "Classic NYSE breadth thrust",
           "state": "NEUTRAL",
           "triggered": false,
-          "current_10d_ema": 0.42461661861261235,
+          "current_10d_ema": 0.4319741016357924,
           "recent_10_session_low_ema": 0.33886150124061354,
           "session_count": 16,
           "minimum_sessions": 10,
@@ -674,8 +552,8 @@
           "freshness_type": "CAPTURED_DAILY_HISTORY_PLUS_CURRENT_INTRADAY",
           "status": "READY",
           "source": "StockCharts NYSE advancing and declining issues ($NYADV / $NYDEC)",
-          "current_raw_advance_share": 0.33759194734804493,
-          "last_updated": "2026-12-03 10:06:00",
+          "current_raw_advance_share": 0.3780581039755352,
+          "last_updated": "2026-12-03 10:29:00",
           "freshness_state": "DELAYED"
         }
       },
@@ -683,101 +561,6 @@
         "tick": "KeyError: 0"
       }
     }
-  },
-  "snapshot_version": "REENTRY_UNIFIED_SNAPSHOT_v1",
-  "snapshot_generated_at_et": "2026-12-03T10:23:09.947837-05:00",
-  "market_prices": {
-    "SPY": {
-      "price": null,
-      "previous_close": null,
-      "change_pct": null,
-      "timestamp_et": null,
-      "source": "Yahoo Finance 5-minute quote context",
-      "decision_input": false
-    },
-    "QQQ": {
-      "price": null,
-      "previous_close": null,
-      "change_pct": null,
-      "timestamp_et": null,
-      "source": "Yahoo Finance 5-minute quote context",
-      "decision_input": false
-    },
-    "^VIX": {
-      "price": null,
-      "previous_close": null,
-      "change_pct": null,
-      "timestamp_et": null,
-      "source": "Yahoo Finance 5-minute quote context",
-      "decision_input": false
-    }
-  },
-  "market_price_errors": [
-    "SPY: ValueError: no intraday close",
-    "QQQ: ValueError: no intraday close",
-    "^VIX: ValueError: no intraday close"
-  ],
-  "sources": {
-    "fast_breadth": {
-      "provider": "StockCharts quote feed",
-      "timestamp": "2026-12-03T10:22:24.667215-05:00",
-      "provisional": true
-    },
-    "NASI_PLUS": {
-      "provider": "Nasdaq Trader daily market file for verified current-year history",
-      "timestamp": "2026-12-03T10:22:24.667215-05:00",
-      "bootstrap_start_date": "2026-01-02",
-      "completed_daily_observations": 221
-    },
-    "MMFD": {
-      "provider": "Nasdaq Trader nasdaqlisted + otherlisted",
-      "timestamp": "2026-12-03T10:22:26.180730-05:00",
-      "coverage_pct": 56.50662251655629
-    },
-    "VVIX": {
-      "provider": "Yahoo Finance",
-      "timestamp": "2026-12-03T10:22:26.180730-05:00",
-      "history_sessions": null
-    },
-    "SKEW": {
-      "provider": "Yahoo Finance SPX options + official SKEW history",
-      "timestamp": null,
-      "source_mode": null,
-      "official_date": null
-    }
-  },
-  "data_quality": {
-    "status": "DEGRADED",
-    "actionable": false,
-    "issues": [
-      "vvix_live: ValueError: No current VVIX intraday quote"
-    ],
-    "warnings": [
-      "MMFD coverage is usable but below 80%: 56.5%",
-      "Live SPX skew proxy unavailable; using official SKEW PRIOR_CLOSE from 2026-12-02."
-    ],
-    "fast_source_availability": {
-      "SPXA20R": true,
-      "breadth_momentum": true,
-      "ad_volume": true,
-      "down_up_ratio": true
-    },
-    "context_source_availability": {
-      "MMFD": true,
-      "NASI_PLUS": true,
-      "VVIX": true,
-      "SKEW_PROXY": false,
-      "SKEW_OFFICIAL": true
-    },
-    "mmfd_coverage_pct": 56.50662251655629,
-    "note": "Data-quality status does not alter REENTRY_UNIFIED_v1 signal thresholds or state logic."
-  },
-  "prospective_history": {
-    "snapshot_count": 409,
-    "market_days": 24,
-    "state_transitions": 4,
-    "go_early_snapshots": 401,
-    "watch_snapshots": 5
   },
   "secondary_confirmation": {
     "version": "REENTRY_SECONDARY_CONFIRMATION_v1",
