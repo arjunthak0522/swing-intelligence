@@ -545,17 +545,17 @@
           "name": "Short-term Nasdaq participation",
           "state": "BUILDING",
           "direction": "FALLING",
-          "above_5dma_pct": 43.99884593190998,
-          "prior_above_5dma_pct": 56.264434180138565,
-          "change_5dma_points": -12.265588248228582,
-          "valid_5dma": 3466,
-          "above_10dma_pct": 61.76300578034682,
-          "prior_above_10dma_pct": 67.3121387283237,
-          "change_10dma_points": -5.549132947976879,
-          "valid_10dma": 3460,
+          "above_5dma_pct": 43.97347174163783,
+          "prior_above_5dma_pct": 56.231967686093476,
+          "change_5dma_points": -12.258495944455646,
+          "valid_5dma": 3468,
+          "above_10dma_pct": 61.709500433150446,
+          "prior_above_10dma_pct": 67.25382616228704,
+          "change_10dma_points": -5.544325729136595,
+          "valid_10dma": 3463,
           "universe_size": 3481,
-          "coverage_5dma_pct": 99.56908934214306,
-          "coverage_10dma_pct": 99.39672507900029,
+          "coverage_5dma_pct": 99.62654409652399,
+          "coverage_10dma_pct": 99.48290721057168,
           "batch_workers": 8,
           "benchmark": "The 5-day average reacts fastest; the 10-day average is steadier. Rising percentages after a washout mean more Nasdaq stocks are participating in the recovery.",
           "meaning": "Shows how many Nasdaq stocks are reclaiming very short-term trends, which can expose an early internal turn before the Nasdaq-100 index looks fully recovered.",
@@ -602,11 +602,11 @@
           "source": "Nasdaq current Nasdaq-100 constituent feed + Yahoo Finance constituent option chains",
           "replication_status": "FREE_DATA_PROXY_NOT_GOLDMAN_EXACT",
           "validation_status": "LIVE_CONTEXT_ONLY_NO_FREE_HISTORICAL_OPTION_SURFACE",
-          "error": "ValueError: Insufficient NDX single-stock option coverage: 1/101 (1.0%)"
+          "error": "ValueError: Insufficient NDX single-stock option coverage: 0/101 (0.0%)"
         }
       },
       "errors": {
-        "ndx_single_stock_skew": "ValueError: Insufficient NDX single-stock option coverage: 1/101 (1.0%)"
+        "ndx_single_stock_skew": "ValueError: Insufficient NDX single-stock option coverage: 0/101 (0.0%)"
       }
     },
     "nyse_context": {
@@ -887,17 +887,17 @@
         "name": "Short-term Nasdaq participation",
         "state": "BUILDING",
         "direction": "FALLING",
-        "above_5dma_pct": 43.99884593190998,
-        "prior_above_5dma_pct": 56.264434180138565,
-        "change_5dma_points": -12.265588248228582,
-        "valid_5dma": 3466,
-        "above_10dma_pct": 61.76300578034682,
-        "prior_above_10dma_pct": 67.3121387283237,
-        "change_10dma_points": -5.549132947976879,
-        "valid_10dma": 3460,
+        "above_5dma_pct": 43.97347174163783,
+        "prior_above_5dma_pct": 56.231967686093476,
+        "change_5dma_points": -12.258495944455646,
+        "valid_5dma": 3468,
+        "above_10dma_pct": 61.709500433150446,
+        "prior_above_10dma_pct": 67.25382616228704,
+        "change_10dma_points": -5.544325729136595,
+        "valid_10dma": 3463,
         "universe_size": 3481,
-        "coverage_5dma_pct": 99.56908934214306,
-        "coverage_10dma_pct": 99.39672507900029,
+        "coverage_5dma_pct": 99.62654409652399,
+        "coverage_10dma_pct": 99.48290721057168,
         "batch_workers": 8,
         "benchmark": "The 5-day average reacts fastest; the 10-day average is steadier. Rising percentages after a washout mean more Nasdaq stocks are participating in the recovery.",
         "meaning": "Shows how many Nasdaq stocks are reclaiming very short-term trends, which can expose an early internal turn before the Nasdaq-100 index looks fully recovered.",
@@ -944,11 +944,11 @@
         "source": "Nasdaq current Nasdaq-100 constituent feed + Yahoo Finance constituent option chains",
         "replication_status": "FREE_DATA_PROXY_NOT_GOLDMAN_EXACT",
         "validation_status": "LIVE_CONTEXT_ONLY_NO_FREE_HISTORICAL_OPTION_SURFACE",
-        "error": "ValueError: Insufficient NDX single-stock option coverage: 1/101 (1.0%)"
+        "error": "ValueError: Insufficient NDX single-stock option coverage: 0/101 (0.0%)"
       }
     },
     "errors": {
-      "ndx_single_stock_skew": "ValueError: Insufficient NDX single-stock option coverage: 1/101 (1.0%)"
+      "ndx_single_stock_skew": "ValueError: Insufficient NDX single-stock option coverage: 0/101 (0.0%)"
     }
   },
   "indicator_completeness": {
