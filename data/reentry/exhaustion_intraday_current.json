@@ -1,9 +1,9 @@
 {
   "research_only": true,
   "official_completed_close_signal_modified": false,
-  "generated_at_utc": "2026-12-16T21:27:09.967767+00:00",
-  "state": "WASHOUT",
-  "candidate_action": "GO_EARLY_INTRADAY",
+  "generated_at_utc": "2026-12-16T21:37:15.040103+00:00",
+  "state": "OVERSOLD",
+  "candidate_action": "WAIT_FOR_WASHOUT",
   "semantics": {
     "OVERSOLD": "selling remains stretched with no intraday turn",
     "WASHOUT_WATCH": "one independent family has turned",
@@ -11,19 +11,19 @@
     "CONFIRMED": "reserved for later completed-session corroboration; never assigned by this intraday script"
   },
   "daily_context_state": "WASHOUT",
-  "turn_family_count": 2,
+  "turn_family_count": 0,
   "families": {
-    "fast_breadth_turn": true,
+    "fast_breadth_turn": false,
     "momentum_turn": false,
-    "net_volume_turn": true,
+    "net_volume_turn": false,
     "down_up_ratio_relief": false
   },
   "values": {
     "market_date": "2026-12-16",
-    "timestamp_et": "2026-12-16T16:27:09.005914-05:00",
-    "state": "WASHOUT",
-    "candidate_action": "GO_EARLY_INTRADAY",
-    "turn_family_count": 2,
+    "timestamp_et": "2026-12-16T16:37:13.632298-05:00",
+    "state": "OVERSOLD",
+    "candidate_action": "WAIT_FOR_WASHOUT",
+    "turn_family_count": 0,
     "daily_context_state": "WASHOUT",
     "SPXA20R": 22.8,
     "NYMO": -47.43,
@@ -41,10 +41,8 @@
     "VVIX": 99.89,
     "VVIX_PRIOR_CLOSE": 105.82,
     "VVIX_DIRECTION": "FALLING",
-    "MMFD": 32.29485396383866,
-    "MMFD_STATE": "NORMAL",
-    "SKEW_OFFICIAL_CLOSE": 135.63,
-    "SKEW_OFFICIAL_PERCENTILE_2Y": 6.944444444444445
+    "SKEW_OFFICIAL_CLOSE": 135.6300048828125,
+    "SKEW_OFFICIAL_PERCENTILE_2Y": 7.0
   },
   "nasi_plus": {
     "formula_version": "NASI_PLUS_RSI14_RANA_19_39_EMA4_EMA10_v1",
@@ -143,42 +141,10 @@
   },
   "source_note": "Intraday breadth and VVIX from StockCharts delayed quote feed; per-symbol vendor timestamp/realtime/cached metadata is preserved in stockcharts_quote_provenance. NASI+ is calculated internally from raw Nasdaq breadth with verified Nasdaq Trader current-year daily history. Shadow research only; state can change before the close.",
   "errors": {},
-  "mmfd_live": {
-    "formula_version": "MMFD_EQUIVALENT_ABOVE_LIVE_5DMA_v1",
-    "provisional_intraday": true,
-    "universe_source": "Nasdaq Trader nasdaqlisted + otherlisted",
-    "universe_definition": "US listed non-ETF, non-test equities; obvious warrants/units/rights/preferreds excluded",
-    "universe_size": 6030,
-    "current_day_bars": 3595,
-    "valid_5d_observations": 3595,
-    "above_5dma_count": 1161,
-    "coverage_pct": 59.61857379767827,
-    "mmfd_live": 32.29485396383866,
-    "reference_scale": {
-      "extreme_oversold_below": 15.0,
-      "oversold_below": 30.0,
-      "neutral_center": 50.0,
-      "strong_above": 70.0,
-      "extreme_overbought_above": 85.0
-    },
-    "failed_symbol_slots": 0,
-    "batch_size": 180,
-    "batch_workers": 8,
-    "source_mode": "FULL_UNIVERSE_FALLBACK",
-    "vendor_crosscheck": {
-      "error": "KeyError: 0"
-    },
-    "state": "NORMAL",
-    "timestamp_et": "2026-12-16T16:27:10.572658-05:00"
-  },
-  "vvix_live": {
-    "error": "ValueError: No current VVIX intraday quote",
-    "timestamp_et": "2026-12-16T16:27:10.572658-05:00"
-  },
   "nyse_context": {
     "version": "REENTRY_NYSE_CONTEXT_v1",
     "market_date": "2026-12-16",
-    "timestamp_et": "2026-12-16T16:27:09.005914-05:00",
+    "timestamp_et": "2026-12-16T16:37:13.632298-05:00",
     "decision_input": false,
     "changes_deploy_trigger": false,
     "changes_recovery_stage": false,
@@ -264,92 +230,6 @@
       "tick": "KeyError: 0"
     }
   },
-  "historical_context": {
-    "version": "REENTRY_HISTORICAL_CONTEXT_v1",
-    "decision_input": false,
-    "minimum_reliable_sessions": 20,
-    "note": "Percentiles are display context only and do not alter REENTRY_UNIFIED_v1. A percentile is withheld until the captured sample reaches the reliability gate.",
-    "metrics": {
-      "NYMO": {
-        "current_value": -47.43,
-        "percentile": null,
-        "sample_percentile": 100.0,
-        "state": "HISTORY BUILDING",
-        "status": "BUILDING_HISTORY",
-        "reliable": false,
-        "session_count": 2,
-        "minimum_reliable_sessions": 20,
-        "history_start_date": "2026-09-09",
-        "history_end_date": "2026-09-10",
-        "methodology": "one completed-session observation per market day"
-      },
-      "NAMO": {
-        "current_value": -26.54,
-        "percentile": null,
-        "sample_percentile": 100.0,
-        "state": "HISTORY BUILDING",
-        "status": "BUILDING_HISTORY",
-        "reliable": false,
-        "session_count": 2,
-        "minimum_reliable_sessions": 20,
-        "history_start_date": "2026-09-09",
-        "history_end_date": "2026-09-10",
-        "methodology": "one completed-session observation per market day"
-      },
-      "NYUD": {
-        "current_value": 30.101075000000037,
-        "percentile": null,
-        "sample_percentile": 71.05263157894737,
-        "state": "HISTORY BUILDING",
-        "status": "BUILDING_HISTORY",
-        "reliable": false,
-        "session_count": 19,
-        "minimum_reliable_sessions": 20,
-        "history_start_date": "2026-09-10",
-        "history_end_date": "2026-12-16",
-        "methodology": "one nearest intraday observation per market day within \u00b145 minutes"
-      },
-      "NAUD": {
-        "current_value": 2362.3753079999997,
-        "percentile": null,
-        "sample_percentile": 76.3157894736842,
-        "state": "HISTORY BUILDING",
-        "status": "BUILDING_HISTORY",
-        "reliable": false,
-        "session_count": 19,
-        "minimum_reliable_sessions": 20,
-        "history_start_date": "2026-09-10",
-        "history_end_date": "2026-12-16",
-        "methodology": "one nearest intraday observation per market day within \u00b145 minutes"
-      },
-      "nyse_down_up_ratio": {
-        "current_value": 0.98728603059152,
-        "percentile": null,
-        "sample_percentile": 28.94736842105263,
-        "state": "HISTORY BUILDING",
-        "status": "BUILDING_HISTORY",
-        "reliable": false,
-        "session_count": 19,
-        "minimum_reliable_sessions": 20,
-        "history_start_date": "2026-09-10",
-        "history_end_date": "2026-12-16",
-        "methodology": "one nearest intraday observation per market day within \u00b145 minutes"
-      },
-      "nasdaq_down_up_ratio": {
-        "current_value": 0.5669496519750855,
-        "percentile": null,
-        "sample_percentile": 28.94736842105263,
-        "state": "HISTORY BUILDING",
-        "status": "BUILDING_HISTORY",
-        "reliable": false,
-        "session_count": 19,
-        "minimum_reliable_sessions": 20,
-        "history_start_date": "2026-09-10",
-        "history_end_date": "2026-12-16",
-        "methodology": "one nearest intraday observation per market day within \u00b145 minutes"
-      }
-    }
-  },
   "unified_engine": {
     "engine_version": "REENTRY_UNIFIED_v1",
     "primary_engine": true,
@@ -363,27 +243,27 @@
       "MMFD_STRONG": false,
       "NASI_OVERBOUGHT": false
     },
-    "weak_signal_count": 2,
+    "weak_signal_count": 1,
     "weak_signals": {
       "SPXA20R_WEAK": false,
-      "MMFD_WEAK": true,
+      "MMFD_WEAK": false,
       "NASI_WEAK": true
     },
     "regime_is_decision_input": false,
-    "recovery_stage": "DEVELOPING",
-    "recovery_stage_reason": "The recovery is developing: at least one breadth or momentum confirmation is active now, but confirmation is not yet broad enough to call the recovery fully established.",
-    "confirmation_strength": "BUILDING",
+    "recovery_stage": "EARLY",
+    "recovery_stage_reason": "The recovery is still early, not fully confirmed. A qualifying reversal has fired, but current breadth and momentum confirmation remains narrow; this is an early re-entry environment rather than an all-clear rally.",
+    "confirmation_strength": "NARROW",
     "confirmation_components": {
-      "current_fast_family_count": 2,
+      "current_fast_family_count": 0,
       "context_support_count": 1,
-      "breadth_confirmation_count": 1,
+      "breadth_confirmation_count": 0,
       "breadth_confirmation": {
-        "FAST_BREADTH_CURRENT": true,
+        "FAST_BREADTH_CURRENT": false,
         "MOMENTUM_CURRENT": false,
         "MMFD_IMPROVING": false,
         "NASI_TURNING_UP": false
       },
-      "volume_confirmation": true,
+      "volume_confirmation": false,
       "stress_relief_count": 1
     },
     "recovery_stage_is_decision_input": false,
@@ -396,16 +276,16 @@
       "DOWN_UP_RATIO_RELIEF": false
     },
     "fast_families_current_snapshot": {
-      "FAST_BREADTH_TURN": true,
+      "FAST_BREADTH_TURN": false,
       "MOMENTUM_TURN": false,
-      "NET_VOLUME_TURN": true,
+      "NET_VOLUME_TURN": false,
       "DOWN_UP_RATIO_RELIEF": false
     },
     "fast_family_memory_minutes": 30,
     "fast_family_last_seen_et": {
-      "FAST_BREADTH_TURN": "2026-12-16T16:27:09.005914-05:00",
+      "FAST_BREADTH_TURN": "2026-12-16T16:28:00.844836-05:00",
       "MOMENTUM_TURN": null,
-      "NET_VOLUME_TURN": "2026-12-16T16:27:09.005914-05:00",
+      "NET_VOLUME_TURN": "2026-12-16T16:28:00.844836-05:00",
       "DOWN_UP_RATIO_RELIEF": null
     },
     "context_support_count": 1,
@@ -415,11 +295,11 @@
       "VVIX_EASING": true,
       "SKEW_NARROWING": false
     },
-    "go_latched_for_session": false,
+    "go_latched_for_session": true,
     "go_triggered_at_et": "2026-12-16T16:28:00.844836-05:00",
     "state": "GO_EARLY",
     "decision": "GO_EARLY",
-    "decision_reason": "Oversold setup is active and at least two independent fast reversal families have turned within the recent confirmation window.",
+    "decision_reason": "GO EARLY already fired earlier this market session and remains latched through the close. Current evidence continues to update but cannot revoke the same-day decision.",
     "logic": "Cash action is HOLD CASH when no oversold setup is active, WATCH when the canonical oversold gate is active but no GO has fired, and DEPLOY once GO EARLY qualifies. GO EARLY requires either 2+ fast reversal families within the last 30 minutes, or 1 recent fast family plus 1 current context turn. Once GO EARLY fires, DEPLOY remains latched through that market session and resets on the next market date. Market-condition labels and recovery-stage labels are descriptive context only and do not modify the trigger.",
     "reentry_window_active": true,
     "reentry_window_trigger_date": "2026-12-16",
@@ -430,10 +310,8 @@
     "reentry_window_reason": "A qualifying DEPLOY fired today, opening a favorable re-entry opportunity. The canonical signal remains the decision source; this window is persistent context only.",
     "reentry_window_is_decision_input": false,
     "market_phase": "MARKET_CLOSED_FINAL",
-    "timestamp_et": "2026-12-16T16:28:00.844836-05:00",
+    "timestamp_et": "2026-12-16T16:37:36.748795-05:00",
     "market_date": "2026-12-16",
-    "data_quality_status": "DEGRADED",
-    "actionable": false,
     "secondary_confirmation": {
       "version": "REENTRY_SECONDARY_CONFIRMATION_v1",
       "decision_input": false,
@@ -524,54 +402,34 @@
     },
     "leading_indicators": {
       "version": "REENTRY_LEADING_INDICATORS_v1",
-      "timestamp_et": "2026-12-16T16:28:00.844836-05:00",
-      "market_date": "2026-12-16",
       "decision_input": false,
       "changes_deploy_trigger": false,
       "changes_recovery_stage": false,
       "creates_new_score": false,
-      "purpose": "Detect early internal repair before the recovery becomes obvious. These indicators provide context only and cannot create, block, delay, or revoke DEPLOY.",
       "indicators": {
         "zweig_breadth_thrust": {
-          "name": "Nasdaq breadth participation surge",
-          "state": "NEUTRAL",
-          "current_10d_ema": 0.44161064543321127,
-          "current_raw_advance_share": 0.542727084626526,
-          "recent_10_session_low_ema": 0.34153770343015927,
-          "session_count": 34,
-          "minimum_sessions": 10,
-          "triggered": false,
-          "direction": "RISING",
-          "benchmark": "Classic breadth-thrust watch: the 10-day average of advancing-stock share moves from 40% or less to 61.5% or more within 10 trading sessions.",
-          "meaning": "Uses Nasdaq advancing-stock participation to look for a rapid shift from broad selling to broad buying. This is a Nasdaq breadth-thrust proxy, not the classic NYSE Zweig series.",
+          "name": "Zweig Breadth Thrust",
+          "state": "UNAVAILABLE",
+          "direction": "UNAVAILABLE",
           "role": "LEADING_CONTEXT_ONLY",
           "decision_input": false,
-          "freshness_type": "INTRADAY_SNAPSHOT_PLUS_CAPTURED_HISTORY",
-          "last_updated": "2026-12-16T16:28:00.844836-05:00",
-          "status": "READY",
-          "source": "RE-ENTRY captured Nasdaq advancing/declining issues (Nasdaq breadth-thrust proxy)",
-          "freshness_state": "DELAYED"
+          "freshness_type": "INTRADAY_OR_DELAYED",
+          "freshness_state": "UNAVAILABLE",
+          "last_updated": null,
+          "status": "UNAVAILABLE",
+          "meaning": "No current or recent valid observation was available. The indicator remains listed so missing data is explicit rather than silently omitted."
         },
         "mcclellan_velocity": {
-          "name": "Nasdaq breadth momentum speed",
-          "state": "TURNING_DOWN",
-          "current_namo": -26.54,
-          "change_1_session": -69.64,
-          "change_3_sessions": -17.1,
-          "velocity_percentile": 1.5151515151515151,
-          "sample_velocity_percentile": 1.5151515151515151,
-          "history_sessions": 34,
-          "minimum_reliable_velocity_sessions": 20,
-          "direction": "FALLING",
-          "benchmark": "A positive change means Nasdaq breadth momentum is improving. A reliable historical percentile is shown only after 20 captured changes.",
-          "meaning": "Measures how quickly Nasdaq participation momentum is repairing instead of waiting for a slower cumulative breadth trend to confirm.",
+          "name": "Nasdaq McClellan Oscillator velocity",
+          "state": "UNAVAILABLE",
+          "direction": "UNAVAILABLE",
           "role": "LEADING_CONTEXT_ONLY",
           "decision_input": false,
-          "freshness_type": "INTRADAY_SNAPSHOT_PLUS_CAPTURED_HISTORY",
-          "last_updated": "2026-12-16T16:28:00.844836-05:00",
-          "status": "RELIABLE",
-          "source": "RE-ENTRY NAMO capture history",
-          "freshness_state": "DELAYED"
+          "freshness_type": "PRIOR_CLOSE_OR_CAPTURED_HISTORY",
+          "freshness_state": "UNAVAILABLE",
+          "last_updated": null,
+          "status": "UNAVAILABLE",
+          "meaning": "No current or recent valid observation was available. The indicator remains listed so missing data is explicit rather than silently omitted."
         },
         "nasdaq_short_breadth": {
           "name": "Short-term Nasdaq breadth",
@@ -579,23 +437,23 @@
           "direction": "UNAVAILABLE",
           "role": "LEADING_CONTEXT_ONLY",
           "decision_input": false,
-          "freshness_type": "UNAVAILABLE",
+          "freshness_type": "CURRENT_DAILY_BAR_OR_PRIOR_CLOSE",
+          "freshness_state": "UNAVAILABLE",
           "last_updated": null,
           "status": "UNAVAILABLE",
-          "error": "ValueError: Insufficient Nasdaq 5DMA breadth coverage: 0/3480",
-          "freshness_state": "UNAVAILABLE"
+          "meaning": "No current or recent valid observation was available. The indicator remains listed so missing data is explicit rather than silently omitted."
         },
         "credit_risk_turn": {
-          "name": "Credit-risk turn",
+          "name": "Credit-risk turn - HYG/LQD",
           "state": "UNAVAILABLE",
           "direction": "UNAVAILABLE",
           "role": "LEADING_CONTEXT_ONLY",
           "decision_input": false,
-          "freshness_type": "UNAVAILABLE",
+          "freshness_type": "DAILY_CLOSE_OR_CURRENT_BAR",
+          "freshness_state": "UNAVAILABLE",
           "last_updated": null,
           "status": "UNAVAILABLE",
-          "error": "ValueError: Insufficient HYG/LQD history",
-          "freshness_state": "UNAVAILABLE"
+          "meaning": "No current or recent valid observation was available. The indicator remains listed so missing data is explicit rather than silently omitted."
         },
         "ndx_single_stock_skew": {
           "name": "Nasdaq-100 single-stock normalized put/call skew proxy",
@@ -611,14 +469,13 @@
         }
       },
       "errors": {
-        "nasdaq_short_breadth": "ValueError: Insufficient Nasdaq 5DMA breadth coverage: 0/3480",
-        "credit_risk_turn": "ValueError: Insufficient HYG/LQD history"
+        "block": "Leading-indicator builder did not complete"
       }
     },
     "nyse_context": {
       "version": "REENTRY_NYSE_CONTEXT_v1",
       "market_date": "2026-12-16",
-      "timestamp_et": "2026-12-16T16:27:09.005914-05:00",
+      "timestamp_et": "2026-12-16T16:37:13.632298-05:00",
       "decision_input": false,
       "changes_deploy_trigger": false,
       "changes_recovery_stage": false,
@@ -704,101 +561,6 @@
         "tick": "KeyError: 0"
       }
     }
-  },
-  "snapshot_version": "REENTRY_UNIFIED_SNAPSHOT_v1",
-  "snapshot_generated_at_et": "2026-12-16T16:28:01.316588-05:00",
-  "market_prices": {
-    "SPY": {
-      "price": null,
-      "previous_close": null,
-      "change_pct": null,
-      "timestamp_et": null,
-      "source": "Yahoo Finance 5-minute quote context",
-      "decision_input": false
-    },
-    "QQQ": {
-      "price": null,
-      "previous_close": null,
-      "change_pct": null,
-      "timestamp_et": null,
-      "source": "Yahoo Finance 5-minute quote context",
-      "decision_input": false
-    },
-    "^VIX": {
-      "price": null,
-      "previous_close": null,
-      "change_pct": null,
-      "timestamp_et": null,
-      "source": "Yahoo Finance 5-minute quote context",
-      "decision_input": false
-    }
-  },
-  "market_price_errors": [
-    "SPY: ValueError: no intraday close",
-    "QQQ: ValueError: no intraday close",
-    "^VIX: ValueError: no intraday close"
-  ],
-  "sources": {
-    "fast_breadth": {
-      "provider": "StockCharts quote feed",
-      "timestamp": "2026-12-16T16:27:09.005914-05:00",
-      "provisional": true
-    },
-    "NASI_PLUS": {
-      "provider": "Nasdaq Trader daily market file for verified current-year history",
-      "timestamp": "2026-12-16T16:27:09.005914-05:00",
-      "bootstrap_start_date": "2026-01-02",
-      "completed_daily_observations": 237
-    },
-    "MMFD": {
-      "provider": "Nasdaq Trader nasdaqlisted + otherlisted",
-      "timestamp": "2026-12-16T16:27:10.572658-05:00",
-      "coverage_pct": 59.61857379767827
-    },
-    "VVIX": {
-      "provider": "Yahoo Finance",
-      "timestamp": "2026-12-16T16:27:10.572658-05:00",
-      "history_sessions": null
-    },
-    "SKEW": {
-      "provider": "Yahoo Finance SPX options + official SKEW history",
-      "timestamp": null,
-      "source_mode": null,
-      "official_date": null
-    }
-  },
-  "data_quality": {
-    "status": "DEGRADED",
-    "actionable": false,
-    "issues": [
-      "vvix_live: ValueError: No current VVIX intraday quote"
-    ],
-    "warnings": [
-      "MMFD coverage is usable but below 80%: 59.6%",
-      "Live SPX skew proxy unavailable; using official SKEW PRIOR_CLOSE from 2026-12-15."
-    ],
-    "fast_source_availability": {
-      "SPXA20R": true,
-      "breadth_momentum": true,
-      "ad_volume": true,
-      "down_up_ratio": true
-    },
-    "context_source_availability": {
-      "MMFD": true,
-      "NASI_PLUS": true,
-      "VVIX": true,
-      "SKEW_PROXY": false,
-      "SKEW_OFFICIAL": true
-    },
-    "mmfd_coverage_pct": 59.61857379767827,
-    "note": "Data-quality status does not alter REENTRY_UNIFIED_v1 signal thresholds or state logic."
-  },
-  "prospective_history": {
-    "snapshot_count": 410,
-    "market_days": 25,
-    "state_transitions": 4,
-    "go_early_snapshots": 402,
-    "watch_snapshots": 5
   },
   "secondary_confirmation": {
     "version": "REENTRY_SECONDARY_CONFIRMATION_v1",
@@ -888,56 +650,53 @@
       }
     }
   },
+  "skew_live": {
+    "name": "Official Cboe Tail-Risk Index",
+    "official_symbol": "SKEW",
+    "official_skew_latest_close": 135.6300048828125,
+    "official_skew_prior_close": 143.61000061035156,
+    "official_skew_date": "2026-12-15",
+    "official_skew_direction": "NARROWING",
+    "official_skew_percentile_2y": 7.0,
+    "official_skew_history_sessions": 500,
+    "source_mode": "OFFICIAL_DAILY_CLOSE_FALLBACK",
+    "official_freshness_state": "PRIOR_CLOSE",
+    "freshness_type": "DAILY_CLOSE",
+    "freshness_state": "PRIOR_CLOSE",
+    "last_updated": "2026-12-15",
+    "source": "Yahoo Finance official SKEW daily history",
+    "provisional_intraday": false
+  },
   "leading_indicators": {
     "version": "REENTRY_LEADING_INDICATORS_v1",
-    "timestamp_et": "2026-12-16T16:28:00.844836-05:00",
-    "market_date": "2026-12-16",
     "decision_input": false,
     "changes_deploy_trigger": false,
     "changes_recovery_stage": false,
     "creates_new_score": false,
-    "purpose": "Detect early internal repair before the recovery becomes obvious. These indicators provide context only and cannot create, block, delay, or revoke DEPLOY.",
     "indicators": {
       "zweig_breadth_thrust": {
-        "name": "Nasdaq breadth participation surge",
-        "state": "NEUTRAL",
-        "current_10d_ema": 0.44161064543321127,
-        "current_raw_advance_share": 0.542727084626526,
-        "recent_10_session_low_ema": 0.34153770343015927,
-        "session_count": 34,
-        "minimum_sessions": 10,
-        "triggered": false,
-        "direction": "RISING",
-        "benchmark": "Classic breadth-thrust watch: the 10-day average of advancing-stock share moves from 40% or less to 61.5% or more within 10 trading sessions.",
-        "meaning": "Uses Nasdaq advancing-stock participation to look for a rapid shift from broad selling to broad buying. This is a Nasdaq breadth-thrust proxy, not the classic NYSE Zweig series.",
+        "name": "Zweig Breadth Thrust",
+        "state": "UNAVAILABLE",
+        "direction": "UNAVAILABLE",
         "role": "LEADING_CONTEXT_ONLY",
         "decision_input": false,
-        "freshness_type": "INTRADAY_SNAPSHOT_PLUS_CAPTURED_HISTORY",
-        "last_updated": "2026-12-16T16:28:00.844836-05:00",
-        "status": "READY",
-        "source": "RE-ENTRY captured Nasdaq advancing/declining issues (Nasdaq breadth-thrust proxy)",
-        "freshness_state": "DELAYED"
+        "freshness_type": "INTRADAY_OR_DELAYED",
+        "freshness_state": "UNAVAILABLE",
+        "last_updated": null,
+        "status": "UNAVAILABLE",
+        "meaning": "No current or recent valid observation was available. The indicator remains listed so missing data is explicit rather than silently omitted."
       },
       "mcclellan_velocity": {
-        "name": "Nasdaq breadth momentum speed",
-        "state": "TURNING_DOWN",
-        "current_namo": -26.54,
-        "change_1_session": -69.64,
-        "change_3_sessions": -17.1,
-        "velocity_percentile": 1.5151515151515151,
-        "sample_velocity_percentile": 1.5151515151515151,
-        "history_sessions": 34,
-        "minimum_reliable_velocity_sessions": 20,
-        "direction": "FALLING",
-        "benchmark": "A positive change means Nasdaq breadth momentum is improving. A reliable historical percentile is shown only after 20 captured changes.",
-        "meaning": "Measures how quickly Nasdaq participation momentum is repairing instead of waiting for a slower cumulative breadth trend to confirm.",
+        "name": "Nasdaq McClellan Oscillator velocity",
+        "state": "UNAVAILABLE",
+        "direction": "UNAVAILABLE",
         "role": "LEADING_CONTEXT_ONLY",
         "decision_input": false,
-        "freshness_type": "INTRADAY_SNAPSHOT_PLUS_CAPTURED_HISTORY",
-        "last_updated": "2026-12-16T16:28:00.844836-05:00",
-        "status": "RELIABLE",
-        "source": "RE-ENTRY NAMO capture history",
-        "freshness_state": "DELAYED"
+        "freshness_type": "PRIOR_CLOSE_OR_CAPTURED_HISTORY",
+        "freshness_state": "UNAVAILABLE",
+        "last_updated": null,
+        "status": "UNAVAILABLE",
+        "meaning": "No current or recent valid observation was available. The indicator remains listed so missing data is explicit rather than silently omitted."
       },
       "nasdaq_short_breadth": {
         "name": "Short-term Nasdaq breadth",
@@ -945,23 +704,23 @@
         "direction": "UNAVAILABLE",
         "role": "LEADING_CONTEXT_ONLY",
         "decision_input": false,
-        "freshness_type": "UNAVAILABLE",
+        "freshness_type": "CURRENT_DAILY_BAR_OR_PRIOR_CLOSE",
+        "freshness_state": "UNAVAILABLE",
         "last_updated": null,
         "status": "UNAVAILABLE",
-        "error": "ValueError: Insufficient Nasdaq 5DMA breadth coverage: 0/3480",
-        "freshness_state": "UNAVAILABLE"
+        "meaning": "No current or recent valid observation was available. The indicator remains listed so missing data is explicit rather than silently omitted."
       },
       "credit_risk_turn": {
-        "name": "Credit-risk turn",
+        "name": "Credit-risk turn - HYG/LQD",
         "state": "UNAVAILABLE",
         "direction": "UNAVAILABLE",
         "role": "LEADING_CONTEXT_ONLY",
         "decision_input": false,
-        "freshness_type": "UNAVAILABLE",
+        "freshness_type": "DAILY_CLOSE_OR_CURRENT_BAR",
+        "freshness_state": "UNAVAILABLE",
         "last_updated": null,
         "status": "UNAVAILABLE",
-        "error": "ValueError: Insufficient HYG/LQD history",
-        "freshness_state": "UNAVAILABLE"
+        "meaning": "No current or recent valid observation was available. The indicator remains listed so missing data is explicit rather than silently omitted."
       },
       "ndx_single_stock_skew": {
         "name": "Nasdaq-100 single-stock normalized put/call skew proxy",
@@ -977,26 +736,8 @@
       }
     },
     "errors": {
-      "nasdaq_short_breadth": "ValueError: Insufficient Nasdaq 5DMA breadth coverage: 0/3480",
-      "credit_risk_turn": "ValueError: Insufficient HYG/LQD history"
+      "block": "Leading-indicator builder did not complete"
     }
-  },
-  "skew_live": {
-    "name": "Official Cboe Tail-Risk Index",
-    "official_symbol": "SKEW",
-    "official_skew_latest_close": 135.63,
-    "official_skew_prior_close": 143.61,
-    "official_skew_date": "2026-12-15",
-    "official_skew_direction": "NARROWING",
-    "official_skew_percentile_2y": 6.944444444444445,
-    "official_skew_history_sessions": 504,
-    "source_mode": "OFFICIAL_DAILY_CLOSE_FALLBACK",
-    "official_freshness_state": "PRIOR_CLOSE",
-    "freshness_type": "DAILY_CLOSE",
-    "freshness_state": "PRIOR_CLOSE",
-    "last_updated": "2026-12-15",
-    "source": "Cboe official SKEW daily history",
-    "provisional_intraday": false
   },
   "indicator_completeness": {
     "contract": "Every defined indicator is present on every published snapshot. Freshness may be LIVE, DELAYED, CACHED_INTRADAY, TODAY_CLOSE, PRIOR_CLOSE, STALE, or UNAVAILABLE.",
